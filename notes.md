@@ -1,0 +1,3 @@
+- added a notes.md
+- modified a statement in notes.js
+- modified a statement in the file in the scripts folder
